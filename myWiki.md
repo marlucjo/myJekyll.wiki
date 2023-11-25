@@ -26,7 +26,8 @@ timeline
           2006 : Twitter
 ```
 
-## Mapas GeoJSON
+## Mapas
+### GeoJSON
 
 ```geojson
 {
@@ -3712,7 +3713,7 @@ timeline
   ]
 }
 ```
-## Mapas TopoJSON
+### TopoJSON
 
 ```topojson
 
