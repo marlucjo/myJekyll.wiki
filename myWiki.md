@@ -1,6 +1,7 @@
-:open_file_folder: [
-Iconos](https://gist.github.com/rxaviers/7360908)
+:open_file_folder: 
+[Iconos](https://gist.github.com/rxaviers/7360908)
 
+https://awes0mem4n.github.io/emojis-github.html
 
 ## Diagramas
 
