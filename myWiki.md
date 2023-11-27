@@ -27,7 +27,28 @@ timeline
 ```
 
 ## Mapas
+
 ### GeoJSON
+
+**GeoJSON** es un formato de intercambio de datos geoespaciales basado en JSON. Soporta los siguientes tipos de geometría: *Point*, *LineString*, *Polygon*, *MultiPoint*, *MultiLineString*, *MultiPolygon* y *GeometryCollection*.
+
+```geojson
+{
+"type": "FeatureCollection",
+                                                                                
+"features": [
+{ "type": "Feature", "properties": { "TOPONIMO": "Aguilones", "COMENTARIO": "témino municipal de san asensi" }, "geometry": { "type": "Point", "coordinates": [ -2.740985923867917, 42.52414848290465 ] } }
+,
+{ "type": "Feature", "properties": { "TOPONIMO": "Alto de La Cueva", "COMENTARIO": null }, "geometry": { "type": "Point", "coordinates": [ -2.644813186300454, 42.289581379164417 ] } }
+,
+{ "type": "Feature", "properties": { "TOPONIMO": "Alto del Ventisquero", "COMENTARIO": null }, "geometry": { "type": "Point", "coordinates": [ -2.647151829118971, 42.28784139633381 ] } }
+,
+{ "type": "Feature", "properties": { "TOPONIMO": "Arroyo de La Berniza", "COMENTARIO": "santa coloma" }, "geometry": { "type": "Point", "coordinates": [ -2.624707028623047, 42.368348010747482 ] } }
+,
+{ "type": "Feature", "properties": { "TOPONIMO": "Barronegro", "COMENTARIO": "témino municipal de nájera" }, "geometry": { "type": "Point", "coordinates": [ -2.763702122537557, 42.473125255923399 ] } }
+]
+  }
+```
 
 ```geojson
 {
@@ -3714,6 +3735,8 @@ timeline
 }
 ```
 ### TopoJSON
+
+**TopoJSON** es una extensión de GeoJSON que codifica topología. TopoJSON introduce un nuevo tipo, *"Topology"*, que contiene objetos GeoJSON.
 
 ```topojson
 
