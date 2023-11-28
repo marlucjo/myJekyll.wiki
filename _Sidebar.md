@@ -1,4 +1,4 @@
-#### [0. Home](https://github.com/marlucjo/myJekyll/wiki)
+#### [:house: Home](https://github.com/marlucjo/myJekyll/wiki)
 
 <details>
   <summary><a href=https://github.com/marlucjo/myJekyll/wiki/myJekyll>1. myJekyll </a></summary>
