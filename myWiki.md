@@ -29,9 +29,12 @@ timeline
           1913 : Segunda revisión : D. Luis Velaz de Medrano
           1936 y 1946: No hay revisión (por guerra civil) 
           1953 : Segunda Ordenación :  D. Vicente Cutanda
-          1963 : Primera revisión 
-          1973 y 1983: No se redactan revisiones
-          1992: Cuarta revisión 
+          1962 : Primera revisión
+          1973 : Segunda revisión
+          1982 : Tercera revisión
+          1992 : Cuarta revisión
+          2007 : Ordenación integral
+          2023 : Primera revisión
 ```
 
 ## Mapas
