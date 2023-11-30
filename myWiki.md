@@ -13,6 +13,13 @@ https://learn.microsoft.com/es-es/azure/devops/project/wiki/markdown-guidance?vi
      * With some
      * Sub bullets
 
+- [ ] A  
+- [ ] B  
+- [ ] C  
+- [x] A  
+- [x] B  
+- [x] C  
+
 ```mermaid
 graph RL;
     A[Controller] -->|Manipulate| B[Model]
