@@ -1,8 +1,26 @@
 :open_file_folder: 
 [Emojis](https://gist.github.com/rxaviers/7360908)
 
+https://learn.microsoft.com/es-es/azure/devops/project/wiki/markdown-guidance?view=azure-devops
 
-## Diagramas
+### A collapsible section with markdown
+<details>
+  <summary>Click to expand!</summary>
+
+  ## Heading
+  1. A numbered
+  2. list
+     * With some
+     * Sub bullets
+
+```mermaid
+graph RL;
+    A[Controller] -->|Manipulate| B[Model]
+    B -->|Display| C
+    A --> |Renders| C[View]
+    C -->|Send request| A  
+```
+</details>
 
 ### gantt
 
