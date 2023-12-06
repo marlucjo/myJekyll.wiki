@@ -31,4 +31,3 @@ Ejemplo: ``map.geojson`` https://gist.github.com/marlucjo/e3c01a566acbbd6caa2096
 https://geojson.io/#id=gist:marlucjo/e3c01a566acbbd6caa2096fa8af7821e
 
 https://geojson.io/#id=gist:marlucjo/a154cc18e277e0c4b9e7769f5aefc2c6
-
