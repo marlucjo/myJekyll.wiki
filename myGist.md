@@ -10,34 +10,10 @@ Los [gist](https://docs.github.com/es/get-started/writing-on-github/editing-and-
 
 ```txt
 {
+  "t{
   "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "id": 104,
-      "properties": {
-        "ID_POL": 107,
-        "PROVINCIA": "05",
-        "MUNICIPIO": "022",
-        "C_TIP_MONT": 1,
-        "NUM_MONTE": "0000000060",
-        "MONT": "0502210000000060",
-        "PROCCAPT": "GPS",
-        "PRECISIO": "E10",
-        "RECURSOP": "TERRENO",
-        "CARTOPROP": "DGMN",
-        "FECHACTU": 20090707,
-        "OBSERVAC": "Levantamiento de mojones con gps CF2",
-        "T_SUP_EST": 5484.9986,
-        "PERIMETER": 38816.925172,
-        "Eti": "060",
-        "Categoria": "PE"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
+  "features": []
+}
 ```
 6. También puede crear un gist interno haciendo clic en  y haciendo clic en Create internal gist.
 
