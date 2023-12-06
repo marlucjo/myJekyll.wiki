@@ -26,7 +26,7 @@ Ejemplo: ``map.geojson`` https://gist.github.com/marlucjo/e3c01a566acbbd6caa2096
 3. Pegamos el contenido de esos archivos en un gist de GiHub
 4. Utilizamos la URL generada directamente en nuestro navegador, para compartirlos. Por ejemplo:
 
-``http://geojson.io/#id=gist:``
+``http://geojson.io/#id=gist:`` + **URL**
 
 https://geojson.io/#id=gist:marlucjo/e3c01a566acbbd6caa2096fa8af7821e
 
