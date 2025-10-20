@@ -51,8 +51,8 @@ Cuando el servidor se detenga, mostrará ``server stopped``.
 
 Además de los binarios del servidor PostgreSQL, el archivo también contiene la herramienta de línea de comandos `psql` y la interfaz gráfica de usuario `pgAdmin`.
 
-- La herramienta de línea de comandos psql se puede utilizar para interactuar con el servidor PostgreSQL desde la línea de comandos. Puedes encontrarla en el directorio .\bin.
+- La herramienta de línea de comandos `psql` se puede utilizar para interactuar con el servidor PostgreSQL desde la línea de comandos. Puedes encontrarla en el directorio .\bin.
 
-- La interfaz gráfica de usuario pgAdmin se puede utilizar para gestionar el servidor PostgreSQL de una manera más amigable para el usuario. Puedes encontrarla en el directorio .\pgAdmin.
+- La interfaz gráfica de usuario `pgAdmin` se puede utilizar para gestionar el servidor PostgreSQL de una manera más amigable para el usuario. Puedes encontrarla en el directorio .\pgAdmin.
 
 
