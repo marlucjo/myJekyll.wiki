@@ -19,3 +19,13 @@ A continuación, ejecuta el siguiente comando para inicializar la base de datos:
 ``cmd.exe``
 
 ``.\bin\initdb.exe -D data -U postgres -W -E UTF8 -A scram-sha-256``
+
+
+Parámetro | Descripción
+-- | --
+-D data | Establece el directorio donde se creará el clúster de la base de datos. En este caso .\data.
+-U postgres | Especifica el usuario que será propietario del clúster de la base de datos. En este caso postgres.
+-W | Solicita la contraseña del usuario especificado con el parámetro -U.
+-E UTF8 | Establece la codificación de la base de datos. En este caso UTF8.
+-A scram-sha-256 | Establece el método de autenticación para la base de datos. En este caso, autenticación por contraseña.
+
