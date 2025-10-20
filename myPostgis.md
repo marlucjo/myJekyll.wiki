@@ -42,3 +42,8 @@ El comando iniciará el servidor PostgreSQL en segundo plano y mostrará ``serve
 # Detenemos el servidor PostgreSQL
 
 Para detener el servidor PostgreSQL, ejecuta el siguiente comando:
+
+``.\bin\pg_ctl.exe stop -D data``
+
+Cuando el servidor se detenga, mostrará ``server stopped``.
+
