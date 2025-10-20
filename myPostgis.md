@@ -12,6 +12,10 @@ El siguiente paso es extraer el archivo descargado en un directorio de tu elecci
 
 # Inicializando la base de datos PostgreSQL
 
+
+
 Antes de poder iniciar el servidor PostgreSQL, necesitas inicializar la base de datos. Para ello, abre una terminal y navega hasta el directorio donde extrajiste los binarios de PostgreSQL.
 
 A continuación, ejecuta el siguiente comando para inicializar la base de datos:
+
+.\bin\initdb.exe -D data -U postgres -W -E UTF8 -A scram-sha-256
