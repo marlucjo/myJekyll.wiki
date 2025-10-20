@@ -18,4 +18,4 @@ Antes de poder iniciar el servidor PostgreSQL, necesitas inicializar la base de 
 
 A continuación, ejecuta el siguiente comando para inicializar la base de datos:
 
-.\bin\initdb.exe -D data -U postgres -W -E UTF8 -A scram-sha-256
+``.\bin\initdb.exe -D data -U postgres -W -E UTF8 -A scram-sha-256``
