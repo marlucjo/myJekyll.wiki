@@ -23,7 +23,7 @@ A continuación, ejecuta el siguiente comando para inicializar la base de datos:
 
 Parámetro | Descripción
 -- | --
--D data | Establece el directorio donde se creará el clúster de la base de datos. En este caso .\data.
+-D data | Establece el directorio donde se creará el *clúster de la base de datos*. En este caso .\data.
 -U postgres | Especifica el usuario que será propietario del clúster de la base de datos. En este caso postgres.
 -W | Solicita la contraseña del usuario especificado con el parámetro -U.
 -E UTF8 | Establece la codificación de la base de datos. En este caso UTF8.
