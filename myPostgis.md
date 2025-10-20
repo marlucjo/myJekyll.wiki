@@ -35,3 +35,10 @@ En este caso, he optado por crear el directorio de datos en el mismo directorio 
 
 Para iniciar el servidor PostgreSQL, ejecuta el siguiente comando:
 
+``.\bin\pg_ctl.exe start -D data``
+
+El comando iniciará el servidor PostgreSQL en segundo plano y mostrará ``server started`` cuando el servidor esté listo.
+
+# Detenemos el servidor PostgreSQL
+
+Para detener el servidor PostgreSQL, ejecuta el siguiente comando:
