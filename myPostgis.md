@@ -29,3 +29,9 @@ Parámetro | Descripción
 -E UTF8 | Establece la codificación de la base de datos. En este caso UTF8.
 -A scram-sha-256 | Establece el método de autenticación para la base de datos. En este caso, autenticación por contraseña.
 
+En este caso, he optado por crear el directorio de datos en el mismo directorio donde se extrajeron los binarios de PostgreSQL. Sin embargo, puedes especificar cualquier directorio que desees, incluso en una unidad diferente.
+
+# Iniciamos el servidor PostgreSQL
+
+Para iniciar el servidor PostgreSQL, ejecuta el siguiente comando:
+
