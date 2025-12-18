@@ -9,7 +9,7 @@
 </details>
 
 <details>
-  <summary><a href= https://github.com/marlucjo/myJekyll/wiki/readthedocs>2. myReadTheDocs</a></summary>
+  <summary><a href= https://github.com/marlucjo/myJekyll/wiki/myReadTheDocs>2. myReadTheDocs</a></summary>
 
    ##### 2.1
    ##### 2.2
